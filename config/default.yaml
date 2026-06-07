@@ -1,0 +1,42 @@
+n_users: 2500
+n_videos: 1000
+days_history: 120
+
+n_playback_sessions: 25000
+n_interactions: 15000
+n_ad_impressions: 10000
+
+advertiser_ids_pool: 50
+cost_nanos_range: [500000000, 5000000000]  # $0.50 – $5.00 per impression
+
+ad_click_rate: 0.03
+
+skew_ratio_popularity: 0.80
+skew_ratio_genre: 0.75
+
+churn_rate_baseline: 0.145
+duplicate_rate_offline: 0.02
+duplicate_rate_stream: 0.02
+
+schema_change_date: "2025-04-01"
+
+base_events_per_min: 300
+burst_multiplier: 5
+burst_windows: ["20:00-20:30", "21:00-21:30"]
+
+late_arrival_rate: 0.15
+late_delay_min_max: [1, 48]
+
+feature_early_skip_seconds: 10
+feature_burst_threshold_events_60m: 20
+
+run_duration_minutes: 90
+
+random_seed: 42
+
+data_dir:
+  offline: data/offline
+  streaming: data/streaming
+  bronze: data/bronze
+  bronze_streaming: data/bronze/raw_media_events
+  features: data/features
